@@ -1,0 +1,5 @@
+{
+  "name": "AeroSim Pro: Jet Engine Dynamics",
+  "description": "A high-fidelity engineering simulator for modular jet engine design, allowing users to swap components, adjust reciprocating piston starter parameters, and visualize real-time thermodynamic performance metrics.",
+  "requestFramePermissions": []
+}
